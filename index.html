@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PSPPro: play your own PSP games on Android, privately, with a friend on a second phone</title>
+<meta name="description" content="PSPPro is a free Android player for the PSP game files you own, built on the PPSSPP engine: ten save slots with pictures, eight controller skins, two-phone play over its own hotspot, an app lock and an engine that is blocked from the internet. No games included, no adverts, no account.">
+<meta name="author" content="Jonathan Jackson">
+<link rel="canonical" href="https://customgpter.github.io/psppro/">
+<meta name="theme-color" content="#f4f6fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#03050b" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PSPPro">
+<meta property="og:title" content="PSPPro: play your own PSP games on Android, privately, with a friend on a second phone">
+<meta property="og:description" content="PSPPro is a free Android player for the PSP game files you own, built on the PPSSPP engine: ten save slots with pictures, eight controller skins, two-phone play over its own hotspot, an app lock and an engine that is blocked from the internet. No games included, no adverts, no account.">
+<meta property="og:url" content="https://customgpter.github.io/psppro/">
+<meta property="og:image" content="https://customgpter.github.io/psppro/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PSPPro&#x27;s library: a Continue card, the row of game icons and the chosen game&#x27;s details, with the bar at the bottom">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+<link rel="preload" href="./assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./assets/site.css?v=1">
+<link rel="stylesheet" href="./assets/house.css?v=1">
+<link rel="stylesheet" href="./assets/apps-list.css?v=1">
+<script src="./assets/apps-list.js?v=1" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PSPPro","url":"https://customgpter.github.io/psppro/","description":"PSPPro is a free Android player for the PSP game files you own, built on the PPSSPP engine: ten save slots with pictures, eight controller skins, two-phone play over its own hotspot, an app lock and an engine that is blocked from the internet. No games included, no adverts, no account.","applicationCategory":"GameApplication","operatingSystem":"Android 10 or later, 64-bit phones","softwareVersion":"1.0.0","downloadUrl":"https://github.com/CustomGPTer/psppro/releases/latest/download/PSPPro.apk","releaseNotes":"https://customgpter.github.io/psppro/releases.html","offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},"inLanguage":"en-GB","image":"https://customgpter.github.io/psppro/assets/og.png","featureList":["Waves or grid","Each game's own look","Continue","Shrink games","Ten slots with pictures","Fast forward and rewind","Saves tab","One-file backup","Eight skins","Your layout","Gamepads","Fixed or floating stick"],"author":{"@type":"Person","name":"Jonathan Jackson"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is PSPPro really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. There is no paid version, no subscription and no adverts. Every feature is there from the start."}},{"@type":"Question","name":"Does it come with any games?","acceptedAnswer":{"@type":"Answer","text":"No. PSPPro comes with no games and no console software. You add game files you have the right to use, such as copies of your own discs or free homebrew."}},{"@type":"Question","name":"Which games does it play?","acceptedAnswer":{"@type":"Answer","text":"PSP games as ISO, CSO, CHD or PBP files, and PSP homebrew. It does not play PS1, PS2 or Vita games. How well a game runs depends on your phone, as with any PSP player."}},{"@type":"Question","name":"Is it on Google Play?","acceptedAnswer":{"@type":"Answer","text":"No. PSPPro is a personal project and is downloaded from this site as an Android app file. It needs Android 10 or later on a 64-bit phone, which covers almost every phone sold since 2019."}},{"@type":"Question","name":"Does it need the internet?","acceptedAnswer":{"@type":"Answer","text":"No, never. Playing, saving, two-phone games and sending the app to a friend all work with no signal. The game engine is blocked from reaching the internet."}},{"@type":"Question","name":"How do two phones play together?","acceptedAnswer":{"@type":"Answer","text":"Both phones need PSPPro and the same game. One taps Together, Host a game, and shows a code; the other taps Join a friend and scans it. PSPPro can make its own private hotspot, so no Wi-Fi is needed. Then both choose the game's own multiplayer or Ad Hoc mode."}},{"@type":"Question","name":"Why does it ask for nearby devices, location or the camera?","acceptedAnswer":{"@type":"Answer","text":"Only for two-phone play. Android needs the nearby devices permission to make a hotspot; on Android 12 and older that permission is called Location, though PSPPro never reads where you are. The camera only reads the host's code. Each is asked for when first needed."}},{"@type":"Question","name":"Why does PSPPro have the network permission if it never goes online?","acceptedAnswer":{"@type":"Answer","text":"Android has no permission for \"phones nearby only\", so two-phone play needs the ordinary network one. PSPPro uses it only to talk to the other phone, and the game engine refuses any internet address."}},{"@type":"Question","name":"Can I use a controller?","acceptedAnswer":{"@type":"Answer","text":"Yes. Bluetooth and USB gamepads are set up by themselves, and every button can be changed in Settings, Controller."}},{"@type":"Question","name":"Is it made by Sony?","acceptedAnswer":{"@type":"Answer","text":"No. PSPPro is an independent app. It is not made, endorsed or sponsored by Sony. PSP is Sony's trademark and is named only to say which games PSPPro plays."}},{"@type":"Question","name":"Is the source code available?","acceptedAnswer":{"@type":"Answer","text":"Yes. PSPPro is free software under the GNU General Public License 3.0 or later, and its complete source is on the source branch of its GitHub project."}},{"@type":"Question","name":"Who made it?","acceptedAnswer":{"@type":"Answer","text":"PSPPro is made by Jonathan Jackson, an independent developer in the United Kingdom, on top of the PPSSPP engine by Henrik Rydgård and its contributors."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+<div class="wrap">
+<a class="brand" href="./" aria-label="PSPPro home"><svg viewBox="0 0 108 108" aria-hidden="true"><defs><linearGradient id="ppbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14275a"/><stop offset=".55" stop-color="#081130"/><stop offset="1" stop-color="#03050b"/></linearGradient><linearGradient id="ppring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6fd3ff"/><stop offset=".6" stop-color="#3d8bff"/><stop offset="1" stop-color="#8a7cff"/></linearGradient></defs><rect width="108" height="108" rx="24" fill="url(#ppbg)"/><path d="M54,26 a22,22 0 1,1 -0.01,0z" fill="none" stroke="url(#ppring)" stroke-width="3.2"/><path d="M48.5,37.5 Q46,36 46,39 L46,57 Q46,60 48.5,58.5 L63.5,49.6 Q66,48 63.5,46.4 Z" fill="#fff"/><path d="M14,74 C34,64 54,86 94,66" fill="none" stroke="#6fd3ff" stroke-width="1.6" stroke-linecap="round"/><path d="M16,80 C40,72 60,90 92,74" fill="none" stroke="#8a7cff" stroke-width="1.2" stroke-linecap="round"/></svg><span>PSPPro</span></a>
+<nav aria-label="Main"><ul><li><a href="./#features">Features</a></li><li><a href="./compare.html">Compare</a></li><li><a href="./releases.html">Releases</a></li><li><a class="more-apps" href="./more-apps.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"/></svg>More apps</a></li></ul></nav>
+<a class="button small" href="./#download"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10.5l5 5 5-5"/><path d="M5 20h14"/></svg>Download</a>
+</div>
+</header>
+<main id="main">
+<div class="hero">
+<div class="wrap hero-grid">
+<div class="hero-copy">
+<h1>Your PSP games, on your phone. And nobody else&#x27;s business.</h1>
+<p class="lede">PSPPro plays the PSP game files you own, straight from the folder you keep them in. It runs on PPSSPP, the best-known PSP engine, wrapped in a library made for your phone: your games in a sweeping row, each with its own art and music, and Continue right where you left off.</p><p class="lede">Save to ten slots with a picture of each moment, rewind a mistake, pick one of eight controller skins or use a gamepad, and play a friend on a second phone with no Wi-Fi or internet at all. The game engine is blocked from the internet, and there are no adverts, accounts or tracking.</p>
+
+<div class="gate-scope"><div class="law-box" data-gate><label><input type="checkbox"> I understand and will use this app within the law</label><p>PSPPro plays game files you supply. No games come with it. <a href="terms.html#law">What the law says</a></p><noscript><p>Turn on JavaScript to tick the box and download.</p></noscript></div><p class="get" id="download"><a class="button" data-href="https://github.com/CustomGPTer/psppro/releases/latest/download/PSPPro.apk" aria-disabled="true" role="link" tabindex="-1"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10.5l5 5 5-5"/><path d="M5 20h14"/></svg>Download for Android</a><a class="aside" href="#install">How to install</a></p></div>
+<ul class="pills"><li>Version 1.0.0</li><li>Android 10 or later, 64-bit phones</li><li>30.1 MB</li></ul>
+<p class="facts">Free, with nothing to unlock. No adverts, no account with the developer, no tracking. <a href="compare.html">Compare</a> or read the <a href="releases.html">release notes</a>.</p>
+<p class="facts">Chrome may say the file might be harmful. It shows this for app files that do not come from Google Play. Choose Download anyway.</p>
+</div>
+<div class="hero-phone"><div class="phone"><img src="./assets/screens/library.png" alt="The library: your games in a sweeping row, with Continue at the top and each game&#x27;s own art behind it." width="393" height="852" fetchpriority="high"></div></div>
+</div>
+</div>
+
+<section class="promises" aria-label="In short">
+<div class="wrap"><ul><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.6 12.4l2.3 2.3 4.5-4.9"/></svg><span><b>No adverts</b><span>None in the app and none on this site.</span></span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.6 12.4l2.3 2.3 4.5-4.9"/></svg><span><b>Nothing to buy</b><span>Every feature is free.</span></span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.6 12.4l2.3 2.3 4.5-4.9"/></svg><span><b>Blocked from the internet</b><span>The engine can only reach phones nearby.</span></span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.6 12.4l2.3 2.3 4.5-4.9"/></svg><span><b>No games included</b><span>Bring your own game files.</span></span></li></ul></div>
+</section>
+
+<section id="screens" aria-labelledby="screens-h">
+<div class="wrap">
+<h2 id="screens-h">A look inside</h2>
+<p class="intro">These are the real screens, drawn from the app&#x27;s own code. The games are made up for these pictures, and the racing game on the screen was drawn for them too. Swipe or scroll sideways to see them all.</p>
+<div class="gallery" tabindex="0" role="region" aria-label="Screens from PSPPro"><figure class="shot"><div class="phone"><img src="./assets/screens/library.png" alt="The library: your games in a sweeping row, with Continue at the top and each game&#x27;s own art behind it." width="393" height="852" loading="eager" decoding="async"></div><figcaption>The library: your games in a sweeping row, with Continue at the top and each game&#x27;s own art behind it.</figcaption></figure><figure class="shot"><div class="phone"><img src="./assets/screens/game.png" alt="Playing upright: the game at the top and the controller underneath. Turn the phone for full screen." width="393" height="852" loading="eager" decoding="async"></div><figcaption>Playing upright: the game at the top and the controller underneath. Turn the phone for full screen.</figcaption></figure><figure class="shot"><div class="phone"><img src="./assets/screens/menu.png" alt="One tap on the menu button pauses the game, with saves, graphics, cheats and controls to hand." width="393" height="852" loading="eager" decoding="async"></div><figcaption>One tap on the menu button pauses the game, with saves, graphics, cheats and controls to hand.</figcaption></figure><figure class="shot"><div class="phone"><img src="./assets/screens/states.png" alt="Ten save slots, each with a picture of the moment you saved, and Undo if you load the wrong one." width="393" height="852" loading="eager" decoding="async"></div><figcaption>Ten save slots, each with a picture of the moment you saved, and Undo if you load the wrong one.</figcaption></figure><figure class="shot"><div class="phone"><img src="./assets/screens/together.png" alt="Together: host a game or join a friend&#x27;s, and send PSPPro to their phone." width="393" height="852" loading="eager" decoding="async"></div><figcaption>Together: host a game or join a friend&#x27;s, and send PSPPro to their phone.</figcaption></figure><figure class="shot"><div class="phone"><img src="./assets/screens/host_code.png" alt="Hosting: PSPPro makes a private hotspot and shows a code for your friend&#x27;s phone to scan." width="393" height="852" loading="eager" decoding="async"></div><figcaption>Hosting: PSPPro makes a private hotspot and shows a code for your friend&#x27;s phone to scan.</figcaption></figure><figure class="shot"><div class="phone"><img src="./assets/screens/join.png" alt="Joining: scan the code, and PSPPro checks you have the same game before you start." width="393" height="852" loading="eager" decoding="async"></div><figcaption>Joining: scan the code, and PSPPro checks you have the same game before you start.</figcaption></figure><figure class="shot"><div class="phone"><img src="./assets/screens/controller.png" alt="Eight controller skins, size, see-through, a fixed or floating stick, vibration and layouts you arrange yourself." width="393" height="852" loading="eager" decoding="async"></div><figcaption>Eight controller skins, size, see-through, a fixed or floating stick, vibration and layouts you arrange yourself.</figcaption></figure><figure class="shot"><div class="phone"><img src="./assets/screens/lock.png" alt="The optional app lock: a PIN, or your fingerprint or face." width="393" height="852" loading="eager" decoding="async"></div><figcaption>The optional app lock: a PIN, or your fingerprint or face.</figcaption></figure><figure class="shot"><div class="phone"><img src="./assets/screens/send.png" alt="Send PSPPro to a friend: by Quick Share or Bluetooth, or a code they scan to download it from your phone." width="393" height="852" loading="eager" decoding="async"></div><figcaption>Send PSPPro to a friend: by Quick Share or Bluetooth, or a code they scan to download it from your phone.</figcaption></figure></div>
+</div>
+</section>
+
+<section id="how" aria-labelledby="how-h">
+<div class="wrap">
+<h2 id="how-h">How it works</h2>
+<p class="intro">PSPPro runs the games on your phone with PPSSPP, the open-source PSP engine. It never needs the internet.</p>
+<ol class="steps"><li><h3>Choose your games folder</h3><p>Point PSPPro at the folder that holds your PSP game files (ISO, CSO, CHD or PBP). It reads them where they are: nothing is copied and nothing is uploaded.</p></li><li><h3>Play</h3><p>Tap a game. The menu button pauses it, with ten save slots, graphics, cheats and controls. Quit, and PSPPro remembers the exact moment so Continue carries on from there.</p></li><li><h3>Play together</h3><p>One phone hosts and shows a code; the other scans it. PSPPro can make its own private hotspot, so it works anywhere, even on a plane. Then choose the game's own multiplayer mode on both.</p></li></ol>
+</div>
+</section>
+
+<section id="features" aria-labelledby="features-h">
+<div class="wrap">
+<h2 id="features-h">Everything is in, and all of it is free</h2>
+<p class="intro">Nothing below is held back for a paid tier, because there is no paid tier.</p>
+<div class="groups"><div class="group"><h3>The library</h3><dl><div><dt>Waves or grid</dt><dd>Your games in a sweeping row like the PSP's own menu, or a tidy grid. Search, favourites and recently played.</dd></div><div><dt>Each game&#x27;s own look</dt><dd>The game's icon, background art and preview tune, read from the game file itself, played quietly and never on silent.</dd></div><div><dt>Continue</dt><dd>Carries on from the exact moment you quit.</dd></div><div><dt>Shrink games</dt><dd>Turns an ISO into a smaller CSO file, checks the copy matches, then offers to delete the original.</dd></div></dl></div><div class="group"><h3>Saves and speed</h3><dl><div><dt>Ten slots with pictures</dt><dd>Each slot shows the moment you saved and when. Undo puts back what was there before a load.</dd></div><div><dt>Fast forward and rewind</dt><dd>Tap fast forward to switch it on, or hold it. Rewind is off until you switch it on.</dd></div><div><dt>Saves tab</dt><dd>Every game's own saves and save states in one place: copy them out, bring them in, or clear them.</dd></div><div><dt>One-file backup</dt><dd>Saves, settings and controller layouts in a single file you keep.</dd></div></dl></div><div class="group"><h3>Controls</h3><dl><div><dt>Eight skins</dt><dd>From Classic Black to Piano White, with a colour picker, size and see-through.</dd></div><div><dt>Your layout</dt><dd>Drag and resize every button, with separate upright and sideways layouts.</dd></div><div><dt>Gamepads</dt><dd>Bluetooth and USB controllers are set up by themselves, and every button can be changed.</dd></div><div><dt>Fixed or floating stick</dt><dd>The stick stays put, or appears wherever your thumb lands.</dd></div></dl></div><div class="group"><h3>The picture</h3><dl><div><dt>Three presets</dt><dd>Battery, Balanced and Max, or every setting by hand.</dd></div><div><dt>Screen filters</dt><dd>Sharp, smooth, LCD grid, CRT and more, changed while you play.</dd></div><div><dt>Upright or sideways</dt><dd>Turns with the phone, or locked the way you like.</dd></div><div><dt>Cheats from a file</dt><dd>Add a cheat file you have and switch each cheat on or off. Off until you choose.</dd></div></dl></div><div class="group"><h3>Two phones, privately</h3><dl><div><dt>Its own hotspot</dt><dd>PSPPro makes a private Wi-Fi with no internet on it, so two phones can play anywhere.</dd></div><div><dt>Scan to join</dt><dd>The host shows a code; the other phone scans it and joins. Or use the same home Wi-Fi.</dd></div><div><dt>App lock</dt><dd>An optional PIN, with fingerprint or face, after a minute away or straight away.</dd></div><div><dt>Send the app</dt><dd>Quick Share, Bluetooth, or a page served from your phone that a friend opens by scanning a code.</dd></div></dl></div></div>
+</div>
+</section>
+
+<section id="privacy" aria-labelledby="privacy-h">
+<div class="wrap">
+<h2 id="privacy-h">Private by design</h2>
+<ul class="plain"><li><h3>Blocked from the internet</h3><p>Every connection the game engine tries to make is checked inside the app. Only phones on the same Wi-Fi or hotspot can be reached; anything else is refused.</p></li><li><h3>Nothing leaves your phone</h3><p>Your games stay in your folder, and saves and settings stay in PSPPro's own storage. No account, no uploads.</p></li><li><h3>No tracking of any kind</h3><p>No adverts, analytics or crash reports. No access to your contacts, microphone or location.</p></li></ul>
+</div>
+</section>
+
+<section id="law" aria-labelledby="law-h" class="law-band">
+<div class="wrap">
+<h2 id="law-h">Use it within the law</h2>
+<p class="intro">PSPPro is for game files you have the right to use, such as copies of your own discs, games you made, or free homebrew games shared by their makers. It comes with no games and no console software.</p>
+<ul class="ticks"><li><b>Copyright, Designs and Patents Act 1988.</b> Copying a game, or downloading or sharing a copy that someone else made, without the copyright owner's permission can infringe copyright (section 16). Making, selling or distributing copies of games without permission can also be a criminal offence (section 107). Only add games you have the right to use.</li></ul>
+<p class="after-table">Laws differ in other countries. If you are not in the UK, the rules where you are apply. Read the <a href="terms.html#law">terms of use</a>.</p>
+</div>
+</section>
+<section id="install" aria-labelledby="install-h">
+<div class="wrap">
+<h2 id="install-h">Installing and updating</h2>
+<p class="intro">PSPPro is not on Google Play, so your phone asks a couple of extra questions the first time.</p>
+<ol class="steps"><li><h3>Download the app file</h3><p>Tap Download on your phone. The file is called PSPPro.apk and is about 30.1 MB. If Chrome says the file might be harmful, choose Download anyway. First tick the box to say you will use the app within the law.</p></li><li><h3>Allow the install</h3><p>Open the file. The first time, Android asks you to allow your browser to install apps. Allow it, go back and tap Install. If Google Play Protect steps in, choose More details, then Install anyway.</p></li><li><h3>Updating later</h3><p>PSPPro never goes online, so it cannot tell you about new versions by itself. In PSPPro, Settings, Check for a newer version opens the releases page in your browser. Install the new file over the old one and your games, saves and settings are kept.</p></li></ol>
+<p class="after-table">Version 1.0.0, released 26 November 2026. See the <a href="releases.html">release notes</a>, or <a href="releases.html#checking">check your download</a>.</p>
+</div>
+</section>
+
+<section id="questions" aria-labelledby="questions-h">
+<div class="wrap">
+<h2 id="questions-h">Questions</h2>
+<div class="faq"><details><summary>Is PSPPro really free?</summary><p>Yes. There is no paid version, no subscription and no adverts. Every feature is there from the start.</p></details><details><summary>Does it come with any games?</summary><p>No. PSPPro comes with no games and no console software. You add game files you have the right to use, such as copies of your own discs or free homebrew.</p></details><details><summary>Which games does it play?</summary><p>PSP games as ISO, CSO, CHD or PBP files, and PSP homebrew. It does not play PS1, PS2 or Vita games. How well a game runs depends on your phone, as with any PSP player.</p></details><details><summary>Is it on Google Play?</summary><p>No. PSPPro is a personal project and is downloaded from this site as an Android app file. It needs Android 10 or later on a 64-bit phone, which covers almost every phone sold since 2019.</p></details><details><summary>Does it need the internet?</summary><p>No, never. Playing, saving, two-phone games and sending the app to a friend all work with no signal. The game engine is blocked from reaching the internet.</p></details><details><summary>How do two phones play together?</summary><p>Both phones need PSPPro and the same game. One taps Together, Host a game, and shows a code; the other taps Join a friend and scans it. PSPPro can make its own private hotspot, so no Wi-Fi is needed. Then both choose the game's own multiplayer or Ad Hoc mode.</p></details><details><summary>Why does it ask for nearby devices, location or the camera?</summary><p>Only for two-phone play. Android needs the nearby devices permission to make a hotspot; on Android 12 and older that permission is called Location, though PSPPro never reads where you are. The camera only reads the host's code. Each is asked for when first needed.</p></details><details><summary>Why does PSPPro have the network permission if it never goes online?</summary><p>Android has no permission for "phones nearby only", so two-phone play needs the ordinary network one. PSPPro uses it only to talk to the other phone, and the game engine refuses any internet address.</p></details><details><summary>Can I use a controller?</summary><p>Yes. Bluetooth and USB gamepads are set up by themselves, and every button can be changed in Settings, Controller.</p></details><details><summary>Is it made by Sony?</summary><p>No. PSPPro is an independent app. It is not made, endorsed or sponsored by Sony. PSP is Sony's trademark and is named only to say which games PSPPro plays.</p></details><details><summary>Is the source code available?</summary><p>Yes. PSPPro is free software under the GNU General Public License 3.0 or later, and its complete source is on the <a href="https://github.com/CustomGPTer/psppro/tree/source">source branch</a> of its GitHub project.</p></details><details><summary>Who made it?</summary><p>PSPPro is made by Jonathan Jackson, an independent developer in the United Kingdom, on top of the PPSSPP engine by Henrik Rydgård and its contributors.</p></details></div>
+</div>
+</section>
+
+<section class="closing" aria-labelledby="closing-h">
+<div class="wrap">
+<div><h2 id="closing-h">Pick up where you left off</h2><p>Free, with no adverts and nothing to unlock. Made by the developer of several other free Android apps: <a href="more-apps.html">see them all</a>.</p></div>
+<a class="button" href="./#download"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10.5l5 5 5-5"/><path d="M5 20h14"/></svg>Download for Android</a>
+</div>
+</section>
+</main>
+<footer class="colophon">
+<div class="wrap">
+<div>
+<a class="brand" href="./" aria-label="PSPPro home"><svg viewBox="0 0 108 108" aria-hidden="true"><defs><linearGradient id="ppbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14275a"/><stop offset=".55" stop-color="#081130"/><stop offset="1" stop-color="#03050b"/></linearGradient><linearGradient id="ppring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6fd3ff"/><stop offset=".6" stop-color="#3d8bff"/><stop offset="1" stop-color="#8a7cff"/></linearGradient></defs><rect width="108" height="108" rx="24" fill="url(#ppbg)"/><path d="M54,26 a22,22 0 1,1 -0.01,0z" fill="none" stroke="url(#ppring)" stroke-width="3.2"/><path d="M48.5,37.5 Q46,36 46,39 L46,57 Q46,60 48.5,58.5 L63.5,49.6 Q66,48 63.5,46.4 Z" fill="#fff"/><path d="M14,74 C34,64 54,86 94,66" fill="none" stroke="#6fd3ff" stroke-width="1.6" stroke-linecap="round"/><path d="M16,80 C40,72 60,90 92,74" fill="none" stroke="#8a7cff" stroke-width="1.2" stroke-linecap="round"/></svg><span>PSPPro</span></a>
+<p>&copy; 2026 Jonathan Jackson. PSPPro is an independent app.</p>
+<p>This site uses no cookies and no tracking. The only script on it unlocks the download once the lawful-use box is ticked.</p>
+<p>Set in Bricolage Grotesque and Atkinson Hyperlegible.</p>
+</div>
+<nav aria-label="The app"><h2>The app</h2><ul>
+<li><a href="./">Home</a></li>
+<li><a href="./compare.html">Compare</a></li>
+<li><a href="./releases.html">Release notes</a></li>
+
+</ul></nav>
+<nav aria-label="Legal"><h2>Legal</h2><ul>
+<li><a href="./privacy.html">Privacy policy</a></li>
+<li><a href="./terms.html">Terms of use</a></li>
+<li><a href="./licences.html">Licences</a></li>
+</ul></nav>
+<nav aria-label="More"><h2>More</h2><ul>
+<li><a href="./more-apps.html">More apps</a></li>
+<li><a href="https://customgpter.github.io/">All apps</a></li>
+<li><a href="https://github.com/CustomGPTer/psppro/issues">Contact</a></li>
+</ul></nav>
+</div>
+</footer>
+</body>
+</html>
