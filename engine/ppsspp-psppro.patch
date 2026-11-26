@@ -1,0 +1,91 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 910f322..0d1add7 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -2877,6 +2877,12 @@ if(ANDROID AND ARM64)
+ 	target_link_options(${CoreLibName} PRIVATE "-Wl,-z,max-page-size=16384")
+ endif()
+ 
++if(ANDROID AND NOT LIBRETRO)
++	target_sources(${CoreLibName} PRIVATE android/jni/psppro_bridge.cpp android/jni/psppro_netguard.cpp)
++	# PSPPro: route every socket call through the local-only network guard (psppro_netguard.cpp).
++	target_link_options(${CoreLibName} PRIVATE "-Wl,--wrap=connect" "-Wl,--wrap=sendto" "-Wl,--wrap=sendmsg" "-Wl,--wrap=getaddrinfo" "-Wl,--wrap=gethostbyname")
++endif()
++
+ list(APPEND LinkCommon ${CoreLibName} ${CMAKE_THREAD_LIBS_INIT})
+ 
+ if(WIN32)
+diff --git a/UI/BackgroundAudio.cpp b/UI/BackgroundAudio.cpp
+index 63f1ed8..c2f2bdf 100644
+--- a/UI/BackgroundAudio.cpp
++++ b/UI/BackgroundAudio.cpp
+@@ -618,3 +618,31 @@ void SoundEffectMixer::LoadSamplesOnThread() {
+ 		LoadDefaultSample(UI::UISound::LEADERBOARD_SUBMITTED);
+ 	}
+ }
++
++// PSPPro: decode a game's preview tune (SND0.AT3) in one go, for the library to play.
++bool PSPPro_DecodeAt3(const std::string &data, std::vector<int16_t> *out, int *sampleRate) {
++	if (data.empty()) return false;
++	RIFFReader file((const uint8_t *)&data[0], (int32_t)data.size());
++	WavData wave;
++	wave.Read(file);
++	if (!wave.raw_data || wave.raw_bytes_per_frame <= 0) return false;
++	uint8_t *extraData = nullptr;
++	size_t extraDataSize = 0;
++	if (wave.codec == PSP_CODEC_AT3) {
++		extraData = &wave.at3_extradata[2];
++		extraDataSize = 14;
++	}
++	AudioDecoder *decoder = CreateAudioDecoder((PSPAudioType)wave.codec, wave.sample_rate, wave.num_channels, wave.raw_bytes_per_frame, extraData, extraDataSize);
++	if (!decoder) return false;
++	std::vector<int16_t> buf(32 * 1024);
++	const size_t maxSamples = (size_t)44100 * 2 * 90;  // at most 90 seconds
++	for (int offset = 0; offset + wave.raw_bytes_per_frame <= wave.raw_data_size && out->size() < maxSamples; offset += wave.raw_bytes_per_frame) {
++		int outSamples = 0, consumed = 0;
++		if (!decoder->Decode(wave.raw_data + offset, wave.raw_bytes_per_frame, &consumed, 2, buf.data(), &outSamples) || outSamples <= 0)
++			break;
++		out->insert(out->end(), buf.begin(), buf.begin() + outSamples * 2);
++	}
++	delete decoder;
++	*sampleRate = wave.sample_rate > 0 ? wave.sample_rate : 44100;
++	return !out->empty();
++}
+diff --git a/UI/EmuScreen.cpp b/UI/EmuScreen.cpp
+index b294842..3b89a8d 100644
+--- a/UI/EmuScreen.cpp
++++ b/UI/EmuScreen.cpp
+@@ -17,6 +17,9 @@
+ 
+ #include "ppsspp_config.h"
+ 
++#include <string>
++void PSPPro_SetBootError(const std::string &error);  // android/jni/psppro_bridge.cpp
++
+ #include <functional>
+ 
+ using namespace std::placeholders;
+@@ -257,6 +260,7 @@ void EmuScreen::ProcessGameBoot(const Path &filename) {
+ 		bootPending_ = false;
+ 		errorMessage_ = error_string;
+ 		ERROR_LOG(Log::Boot, "Boot failed: %s", errorMessage_.c_str());
++		PSPPro_SetBootError(error_string);
+ 		return;
+ 	case BootState::Complete:
+ 		// Done booting!
+diff --git a/UI/MainScreen.cpp b/UI/MainScreen.cpp
+index 1af913c..4cc852d 100644
+--- a/UI/MainScreen.cpp
++++ b/UI/MainScreen.cpp
+@@ -119,6 +119,11 @@ static bool IsTempPath(const Path &str) {
+ 
+ MainScreen::MainScreen() {
+ 	g_BackgroundAudio.SetGame(Path());
++#if PPSSPP_PLATFORM(ANDROID)
++	// PSPPro has its own library. If the engine ever falls back to its main menu
++	// (for example when a game exits itself), close the game screen instead.
++	System_ExitApp();
++#endif
+ }
+ 
+ MainScreen::~MainScreen() {

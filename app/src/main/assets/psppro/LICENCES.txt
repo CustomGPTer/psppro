@@ -1,0 +1,42 @@
+PSPPro
+Copyright (C) 2026 Jonathan Jackson
+
+PSPPro is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. (The PPSSPP engine on its own is licensed GPL 2.0 or later; because some parts it includes are GPL 3, the app as a whole is GPL 3 or later.)
+
+PSPPro is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details. The full source code is published on GitHub alongside every release.
+
+PSPPro does not include any games, BIOS files or Sony software. "PSP" is a trademark of Sony Interactive Entertainment. PSPPro is not made, approved or supported by Sony.
+
+————————————————————————————————
+
+PPSSPP — the PSP emulation engine
+Copyright (C) 2012- PPSSPP Project and contributors (Henrik Rydgård and many others).
+Licensed under the GNU General Public License, version 2.0 or later.
+PSPPro uses PPSSPP 1.20.4 with changes: a new front end, a network guard that blocks every internet address (only phones on the same Wi-Fi or hotspot can be reached, for two-phone games), and removed features that reach the internet.
+
+Third-party code inside the engine, each under its own licence:
+• FFmpeg (video and audio decoding) — GNU LGPL 2.1 or later
+• glslang, SPIRV-Cross — BSD-3 / Apache 2.0
+• Vulkan headers, Vulkan Memory Allocator — Apache 2.0 / MIT
+• libchdr, LZMA SDK, zlib, zstd, xxHash, CityHash, SFMT — BSD / public domain / zlib licences
+• libpng, libzip, snappy, minimp3, at3_standalone (from FFmpeg, LGPL) — their own permissive licences
+• Lua, sol2, rapidjson, gason, pugixml, nanosvg, stb, jpge, basis_universal, xbrz — MIT / zlib / public domain / GPL 3 (xbrz)
+• libkirk (PSP crypto) — GPL 3 or later
+• armips, cpu_features, libadrenotools — MIT / Apache 2.0 / BSD-2
+
+Full licence texts are in the engine source under ext/ and in the PSPPro source on GitHub.
+
+————————————————————————————————
+
+Outfit typeface
+Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)
+Licensed under the SIL Open Font License, Version 1.1.
+
+Android Jetpack libraries (Compose, AppCompat, Core, Activity, Lifecycle, DocumentFile, CameraX)
+Copyright The Android Open Source Project. Licensed under the Apache License 2.0.
+
+ZXing ("Zebra Crossing") core — drawing and reading the two-phone codes
+Copyright ZXing authors. Licensed under the Apache License 2.0.
+
+Kotlin and kotlinx.coroutines
+Copyright JetBrains s.r.o. and contributors. Licensed under the Apache License 2.0.
