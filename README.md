@@ -6,6 +6,6 @@ Website: https://customgpter.github.io/psppro/
 
 Download: https://github.com/CustomGPTer/psppro/releases/latest/download/PSPPro.apk
 
-## Source code
+## Built on
 
-PSPPro is free software under the GNU General Public License, version 3 or later. Its complete source, including the changes made to the PPSSPP engine, is on the [source branch](https://github.com/CustomGPTer/psppro/tree/source) of this project.
+PSPPro is built on PPSSPP, the open-source PSP engine (GNU General Public License 2.0 or later).
