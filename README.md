@@ -10,7 +10,42 @@
 
 ## About PSPPro
 
-PSPPro is a free Android player for the PSP game files you own, built on the PPSSPP engine: ten save slots with pictures, eight controller skins, two-phone play over its own hotspot, an app lock and an engine that is blocked from the internet. No games included, no adverts, no account.
+PSPPro plays the PSP game files you own with the PPSSPP engine: ten save slots with pictures, eight controller skins, two-phone play over its own hotspot, an app lock and a game engine that is blocked from the internet. No games come with it.
+
+### The library
+
+- **Waves or grid:** Your games in a sweeping row like the PSP's own menu, or a tidy grid. Search, favourites and recently played.
+- **Each game's own look:** The game's icon, background art and preview tune, read from the game file itself, played quietly and never on silent.
+- **Continue:** Carries on from the exact moment you quit.
+- **Shrink games:** Turns an ISO into a smaller CSO file, checks the copy matches, then offers to delete the original.
+
+### Saves and speed
+
+- **Ten slots with pictures:** Each slot shows the moment you saved and when. Undo puts back what was there before a load.
+- **Fast forward and rewind:** Tap fast forward to switch it on, or hold it. Rewind is off until you switch it on.
+- **Saves tab:** Every game's own saves and save states in one place: copy them out, bring them in, or clear them.
+- **One-file backup:** Saves, settings and controller layouts in a single file you keep.
+
+### Controls
+
+- **Eight skins:** From Classic Black to Piano White, with a colour picker, size and see-through.
+- **Your layout:** Drag and resize every button, with separate upright and sideways layouts.
+- **Gamepads:** Bluetooth and USB controllers are set up by themselves, and every button can be changed.
+- **Fixed or floating stick:** The stick stays put, or appears wherever your thumb lands.
+
+### The picture
+
+- **Three presets:** Battery, Balanced and Max, or every setting by hand.
+- **Screen filters:** Sharp, smooth, LCD grid, CRT and more, changed while you play.
+- **Upright or sideways:** Turns with the phone, or locked the way you like.
+- **Cheats from a file:** Add a cheat file you have and switch each cheat on or off. Off until you choose.
+
+### Two phones, privately
+
+- **Its own hotspot:** PSPPro makes a private Wi-Fi with no internet on it, so two phones can play anywhere.
+- **Scan to join:** The host shows a code; the other phone scans it and joins. Or use the same home Wi-Fi.
+- **App lock:** An optional PIN, with fingerprint or face, after a minute away or straight away.
+- **Send the app:** Quick Share, Bluetooth, or a page served from your phone that a friend opens by scanning a code.
 
 > **Please read before you download:** Playing copies of games you have no right to copy can break copyright law. [What the law says](https://torusapps.com/law/#psppro).
 
