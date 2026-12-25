@@ -8,6 +8,15 @@
 
 <p align="center"><img src="screens/psppro-1.webp" width="220" alt="PSPPro screen 1"> <img src="screens/psppro-2.webp" width="220" alt="PSPPro screen 2"> <img src="screens/psppro-3.webp" width="220" alt="PSPPro screen 3"></p>
 
+## Open source
+
+PSPPro is free software under the [GNU GPL version 3](LICENSE) or any later version, because it is built on the [PPSSPP](https://www.ppsspp.org/) engine, © 2012 onwards Henrik Rydgård and the PPSSPP contributors (GPL 2.0 or later). Anyone can read the code, check what it does, change it and build it.
+
+- **Source code:** the [`PSPPro/`](PSPPro/) folder holds everything the current release is built from, and [its own notes](PSPPro/README.md) say how to build it.
+- **The engine:** PPSSPP 1.20.4 with the changes in [`PSPPro/engine/`](PSPPro/engine/). `build-engine.sh` downloads that version, applies them and builds the engine again.
+- **Other parts:** their notices are in [LICENCES.txt](PSPPro/app/src/main/assets/psppro/LICENCES.txt), also shown in the app.
+- **No signing key is included,** so a copy you build installs only if the official app isn't already on the phone.
+
 ## About PSPPro
 
 PSPPro plays the PSP game files you own with the PPSSPP engine: ten save slots with pictures, eight controller skins, two-phone play over its own hotspot, an app lock and a game engine that is blocked from the internet. No games come with it.

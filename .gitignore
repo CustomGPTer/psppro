@@ -1,0 +1,11 @@
+.gradle/
+build/
+local.properties
+keystore/
+*.jks
+*.keystore
+*.idsig
+.idea/
+*.iml
+engine/ppsspp/
+engine/build-arm64/
